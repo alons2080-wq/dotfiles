@@ -1,0 +1,97 @@
+==========================================
+        Kitty Terminal Configuration
+          Keyboard Shortcut Manual
+==========================================
+
+Document Version : 1.0
+Configuration    : kitty.conf
+Author           : User
+Format           : Legacy Documentation
+
+------------------------------------------
+COPY AND PASTE
+------------------------------------------
+
+map ctrl+shift+c copy_to_clipboard
+
+    Copies the currently selected text
+    to the system clipboard.
+
+    Shortcut:
+        CTRL + SHIFT + C
+
+------------------------------------------
+
+map ctrl+shift+v paste_from_clipboard
+
+    Pastes the contents of the system
+    clipboard into the current terminal.
+
+    Shortcut:
+        CTRL + SHIFT + V
+
+------------------------------------------
+TAB MANAGEMENT
+------------------------------------------
+
+map ctrl+shift+t new_tab
+
+    Opens a new terminal tab inside the
+    current Kitty window.
+
+    Shortcut:
+        CTRL + SHIFT + T
+
+------------------------------------------
+
+map ctrl+shift+w close_tab
+
+    Closes the currently active tab.
+
+    Shortcut:
+        CTRL + SHIFT + W
+
+------------------------------------------
+WINDOW MANAGEMENT
+------------------------------------------
+
+map ctrl+shift+enter new_window
+
+    Opens a completely new Kitty window.
+
+    Shortcut:
+        CTRL + SHIFT + ENTER
+
+------------------------------------------
+FONT SIZE
+------------------------------------------
+
+map ctrl+shift+= increase_font_size
+
+    Increases the terminal font size.
+
+    Shortcut:
+        CTRL + SHIFT + =
+
+------------------------------------------
+
+map ctrl+shift+- decrease_font_size
+
+    Decreases the terminal font size.
+
+    Shortcut:
+        CTRL + SHIFT + -
+
+------------------------------------------
+
+map ctrl+shift+backspace restore_font_size
+
+    Restores the font size back to its
+    default configured value.
+
+    Shortcut:
+        CTRL + SHIFT + BACKSPACE
+
+==========================================
+                END OF FILE
+==========================================

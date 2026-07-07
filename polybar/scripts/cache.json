@@ -1,0 +1,1268 @@
+{
+    "freedoom1": {
+        "name": "Freedoom 1",
+        "icon": "io.github.freedoom.Phase1",
+        "wm_class": "",
+        "exec": "freedoom1"
+    },
+    "io.github.freedoom.phase1": {
+        "name": "Freedoom 1",
+        "icon": "io.github.freedoom.Phase1",
+        "wm_class": "",
+        "exec": "freedoom1"
+    },
+    "agent": {
+        "name": "Geoclue Demo agent",
+        "icon": "mark-location-symbolic",
+        "wm_class": "",
+        "exec": "agent"
+    },
+    "geoclue-demo-agent": {
+        "name": "Geoclue Demo agent",
+        "icon": "mark-location-symbolic",
+        "wm_class": "",
+        "exec": "agent"
+    },
+    "xed": {
+        "name": "New Window",
+        "icon": "accessories-text-editor",
+        "wm_class": "",
+        "exec": "xed"
+    },
+    "org.x.editor": {
+        "name": "New Window",
+        "icon": "accessories-text-editor",
+        "wm_class": "",
+        "exec": "xed"
+    },
+    "bulky": {
+        "name": "File Renamer",
+        "icon": "bulky",
+        "wm_class": "",
+        "exec": "bulky"
+    },
+    "xviewer": {
+        "name": "Image Viewer",
+        "icon": "xviewer",
+        "wm_class": "",
+        "exec": "xviewer"
+    },
+    "seahorse": {
+        "name": "Passwords and Keys",
+        "icon": "org.gnome.seahorse.Application",
+        "wm_class": "",
+        "exec": "seahorse"
+    },
+    "org.gnome.seahorse.application": {
+        "name": "Passwords and Keys",
+        "icon": "org.gnome.seahorse.Application",
+        "wm_class": "",
+        "exec": "seahorse"
+    },
+    "mate-about": {
+        "name": "About MATE",
+        "icon": "mate-desktop",
+        "wm_class": "",
+        "exec": "mate-about"
+    },
+    "rofi-theme-selector": {
+        "name": "Rofi Theme Selector",
+        "icon": "rofi",
+        "wm_class": "",
+        "exec": "rofi-theme-selector"
+    },
+    "cinnamon-settings": {
+        "name": "Graphics Tablet",
+        "icon": "cs-tablet",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-startup": {
+        "name": "Startup Applications",
+        "icon": "cs-startup-programs",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-hotcorner": {
+        "name": "Hot Corners",
+        "icon": "cs-overview",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "sticky": {
+        "name": "Notes",
+        "icon": "sticky",
+        "wm_class": "",
+        "exec": "sticky"
+    },
+    "gnome-disks": {
+        "name": "Disk Image Writer",
+        "icon": "drive-removable-media",
+        "wm_class": "",
+        "exec": "gnome-disks"
+    },
+    "org.gnome.diskutility": {
+        "name": "Disks",
+        "icon": "org.gnome.DiskUtility",
+        "wm_class": "",
+        "exec": "gnome-disks"
+    },
+    "chocolate-setup": {
+        "name": "Chocolate Setup",
+        "icon": "chocolate-setup",
+        "wm_class": "",
+        "exec": "chocolate-setup"
+    },
+    "org.chocolate_doom.setup": {
+        "name": "Chocolate Setup",
+        "icon": "chocolate-setup",
+        "wm_class": "",
+        "exec": "chocolate-setup"
+    },
+    "mintreport": {
+        "name": "System Information",
+        "icon": "mintreport",
+        "wm_class": "",
+        "exec": "mintreport"
+    },
+    "cinnamon-display-panel": {
+        "name": "Display",
+        "icon": "cs-display",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "gnome-online-accounts-gtk": {
+        "name": "Online Accounts",
+        "icon": "gnome-online-accounts-gtk",
+        "wm_class": "",
+        "exec": "gnome-online-accounts-gtk"
+    },
+    "onboard": {
+        "name": "Onboard",
+        "icon": "onboard",
+        "wm_class": "",
+        "exec": "onboard"
+    },
+    "gnome-system-monitor": {
+        "name": "GNOME System Monitor",
+        "icon": "org.gnome.SystemMonitor",
+        "wm_class": "gnome-system-monitor",
+        "exec": "gnome-system-monitor"
+    },
+    "org.gnome.systemmonitor": {
+        "name": "System Monitor",
+        "icon": "org.gnome.SystemMonitor",
+        "wm_class": "gnome-system-monitor",
+        "exec": "gnome-system-monitor"
+    },
+    "libreoffice-writer": {
+        "name": "New Document",
+        "icon": "document-new",
+        "wm_class": "libreoffice-writer",
+        "exec": "libreoffice"
+    },
+    "libreoffice": {
+        "name": "New Drawing",
+        "icon": "document-new",
+        "wm_class": "libreoffice-draw",
+        "exec": "libreoffice"
+    },
+    "qt6ct": {
+        "name": "Qt6 Settings",
+        "icon": "preferences-desktop-theme",
+        "wm_class": "",
+        "exec": "qt6ct"
+    },
+    "captain": {
+        "name": "Package Installer",
+        "icon": "package",
+        "wm_class": "",
+        "exec": "captain"
+    },
+    "chocolate-doom": {
+        "name": "Chocolate Doom",
+        "icon": "chocolate-doom",
+        "wm_class": "",
+        "exec": "chocolate-doom"
+    },
+    "org.chocolate_doom.doom": {
+        "name": "Chocolate Doom",
+        "icon": "chocolate-doom",
+        "wm_class": "",
+        "exec": "chocolate-doom"
+    },
+    "xreader": {
+        "name": "Document Viewer",
+        "icon": "xreader",
+        "wm_class": "",
+        "exec": "xreader"
+    },
+    "cinnamon-menu-editor": {
+        "name": "Cinnamon Menu Editor",
+        "icon": "alacarte",
+        "wm_class": "",
+        "exec": "cinnamon-menu-editor"
+    },
+    "mintstick": {
+        "name": "USB Stick Formatter",
+        "icon": "mintstick",
+        "wm_class": "",
+        "exec": "mintstick"
+    },
+    "mintstick-format-kde": {
+        "name": "USB Stick Formatter",
+        "icon": "system-run",
+        "wm_class": "",
+        "exec": "mintstick"
+    },
+    "qt5ct": {
+        "name": "Qt5 Settings",
+        "icon": "preferences-desktop-theme",
+        "wm_class": "",
+        "exec": "qt5ct"
+    },
+    "celluloid": {
+        "name": "New Window",
+        "icon": "io.github.celluloid_player.Celluloid",
+        "wm_class": "Celluloid",
+        "exec": "celluloid"
+    },
+    "io.github.celluloid_player.celluloid": {
+        "name": "New Window",
+        "icon": "io.github.celluloid_player.Celluloid",
+        "wm_class": "Celluloid",
+        "exec": "celluloid"
+    },
+    "vim": {
+        "name": "Vim",
+        "icon": "gvim",
+        "wm_class": "",
+        "exec": "vim"
+    },
+    "cinnamon-settings-backgrounds": {
+        "name": "Backgrounds",
+        "icon": "cs-backgrounds",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-keyboard": {
+        "name": "Keyboard",
+        "icon": "cs-keyboard",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "rofi": {
+        "name": "Rofi",
+        "icon": "rofi",
+        "wm_class": "",
+        "exec": "rofi"
+    },
+    "cinnamon-settings-gestures": {
+        "name": "Gestures",
+        "icon": "cs-gestures",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "filezilla": {
+        "name": "FileZilla",
+        "icon": "filezilla",
+        "wm_class": "",
+        "exec": "filezilla"
+    },
+    "webapp-manager": {
+        "name": "Web Apps",
+        "icon": "webapp-manager",
+        "wm_class": "",
+        "exec": "webapp-manager"
+    },
+    "virt-manager": {
+        "name": "Virtual Machine Manager",
+        "icon": "virt-manager",
+        "wm_class": "",
+        "exec": "virt-manager"
+    },
+    "cinnamon-settings-actions": {
+        "name": "Actions",
+        "icon": "cs-actions",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "mintlocale": {
+        "name": "Languages",
+        "icon": "preferences-desktop-locale",
+        "wm_class": "",
+        "exec": "mintlocale"
+    },
+    "warpinator": {
+        "name": "Warpinator",
+        "icon": "org.x.Warpinator",
+        "wm_class": "",
+        "exec": "warpinator"
+    },
+    "org.x.warpinator": {
+        "name": "Warpinator",
+        "icon": "org.x.Warpinator",
+        "wm_class": "",
+        "exec": "warpinator"
+    },
+    "btop": {
+        "name": "btop++",
+        "icon": "btop",
+        "wm_class": "",
+        "exec": "btop"
+    },
+    "nemo-desktop": {
+        "name": "Nemo",
+        "icon": "",
+        "wm_class": "",
+        "exec": "nemo-desktop"
+    },
+    "nemo-autostart": {
+        "name": "Nemo",
+        "icon": "",
+        "wm_class": "",
+        "exec": "nemo-desktop"
+    },
+    "gnome-screenshot": {
+        "name": "Take a Screenshot of the Current Window",
+        "icon": "org.gnome.Screenshot",
+        "wm_class": "",
+        "exec": "gnome-screenshot"
+    },
+    "org.gnome.screenshot": {
+        "name": "Take a Screenshot of the Current Window",
+        "icon": "org.gnome.Screenshot",
+        "wm_class": "",
+        "exec": "gnome-screenshot"
+    },
+    "muffin": {
+        "name": "Muffin",
+        "icon": "",
+        "wm_class": "",
+        "exec": "muffin"
+    },
+    "qemu": {
+        "name": "QEMU",
+        "icon": "qemu",
+        "wm_class": "",
+        "exec": ""
+    },
+    "remote-viewer": {
+        "name": "Remote Viewer",
+        "icon": "virt-viewer",
+        "wm_class": "",
+        "exec": "remote-viewer"
+    },
+    "gnome-terminal-preferences": {
+        "name": "Terminal Preferences",
+        "icon": "org.gnome.Terminal.Preferences",
+        "wm_class": "Gnome-terminal-preferences",
+        "exec": "gnome-terminal"
+    },
+    "gnome-terminal": {
+        "name": "Preferences",
+        "icon": "org.gnome.Terminal",
+        "wm_class": "Gnome-terminal",
+        "exec": "gnome-terminal"
+    },
+    "org.gnome.terminal.preferences": {
+        "name": "Terminal Preferences",
+        "icon": "org.gnome.Terminal.Preferences",
+        "wm_class": "Gnome-terminal-preferences",
+        "exec": "gnome-terminal"
+    },
+    "gnome-font-viewer": {
+        "name": "Fonts",
+        "icon": "org.gnome.font-viewer",
+        "wm_class": "",
+        "exec": "gnome-font-viewer"
+    },
+    "org.gnome.font-viewer": {
+        "name": "Fonts",
+        "icon": "org.gnome.font-viewer",
+        "wm_class": "",
+        "exec": "gnome-font-viewer"
+    },
+    "pkexec": {
+        "name": "System Administration",
+        "icon": "mintsysadm",
+        "wm_class": "",
+        "exec": "pkexec"
+    },
+    "mintsources": {
+        "name": "Software Sources",
+        "icon": "mintsources",
+        "wm_class": "",
+        "exec": "pkexec"
+    },
+    "gnome-disk-image-writer": {
+        "name": "Disk Image Writer",
+        "icon": "drive-removable-media",
+        "wm_class": "",
+        "exec": "gnome-disks"
+    },
+    "blueman-manager": {
+        "name": "Bluetooth Manager",
+        "icon": "blueman",
+        "wm_class": "",
+        "exec": "blueman-manager"
+    },
+    "libreoffice-xsltfilter": {
+        "name": "LibreOffice XSLT based filters",
+        "icon": "",
+        "wm_class": "",
+        "exec": "libreoffice"
+    },
+    "libreoffice-impress": {
+        "name": "New Presentation",
+        "icon": "document-new",
+        "wm_class": "libreoffice-impress",
+        "exec": "libreoffice"
+    },
+    "cinnamon-settings-universal-access": {
+        "name": "Accessibility",
+        "icon": "cs-universal-access",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "libreoffice-startcenter": {
+        "name": "Math",
+        "icon": "libreoffice-startcenter",
+        "wm_class": "libreoffice-startcenter",
+        "exec": "libreoffice"
+    },
+    "firefox": {
+        "name": "YouTube",
+        "icon": "Youtube-youtube.com",
+        "wm_class": "",
+        "exec": "firefox"
+    },
+    "code": {
+        "name": "New Empty Window",
+        "icon": "vscode",
+        "wm_class": "Code",
+        "exec": "code"
+    },
+    "code-url-handler": {
+        "name": "Visual Studio Code - URL Handler",
+        "icon": "vscode",
+        "wm_class": "",
+        "exec": "code"
+    },
+    "gnome-power-statistics": {
+        "name": "Power Statistics",
+        "icon": "org.gnome.PowerStats",
+        "wm_class": "",
+        "exec": "gnome-power-statistics"
+    },
+    "org.gnome.powerstats": {
+        "name": "Power Statistics",
+        "icon": "org.gnome.PowerStats",
+        "wm_class": "",
+        "exec": "gnome-power-statistics"
+    },
+    "lightdm-settings": {
+        "name": "Login Window",
+        "icon": "lightdm-settings",
+        "wm_class": "",
+        "exec": "pkexec"
+    },
+    "evolution-alarm-notify": {
+        "name": "Events and Tasks Reminders",
+        "icon": "org.gnome.Evolution-alarm-notify",
+        "wm_class": "",
+        "exec": "evolution-alarm-notify"
+    },
+    "org.gnome.evolution-alarm-notify": {
+        "name": "Events and Tasks Reminders",
+        "icon": "org.gnome.Evolution-alarm-notify",
+        "wm_class": "",
+        "exec": "evolution-alarm-notify"
+    },
+    "cinnamon-screensaver": {
+        "name": "Screensaver",
+        "icon": "",
+        "wm_class": "",
+        "exec": "cinnamon-screensaver"
+    },
+    "org.cinnamon.screensaver": {
+        "name": "Screensaver",
+        "icon": "",
+        "wm_class": "",
+        "exec": "cinnamon-screensaver"
+    },
+    "gnome-system-monitor-kde": {
+        "name": "GNOME System Monitor",
+        "icon": "org.gnome.SystemMonitor",
+        "wm_class": "gnome-system-monitor",
+        "exec": "gnome-system-monitor"
+    },
+    "blueman-adapters": {
+        "name": "Bluetooth Adapters",
+        "icon": "blueman-device",
+        "wm_class": "",
+        "exec": "blueman-adapters"
+    },
+    "org.freedesktop.xwayland": {
+        "name": "Xwayland",
+        "icon": "",
+        "wm_class": "",
+        "exec": ""
+    },
+    "cinnamon-color-panel": {
+        "name": "Color",
+        "icon": "cs-color",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-general": {
+        "name": "General",
+        "icon": "cs-general",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "simple-scan": {
+        "name": "Document Scanner",
+        "icon": "org.gnome.SimpleScan",
+        "wm_class": "",
+        "exec": "simple-scan"
+    },
+    "cinnamon-launcher": {
+        "name": "Cinnamon",
+        "icon": "",
+        "wm_class": "",
+        "exec": "cinnamon-launcher"
+    },
+    "cinnamon": {
+        "name": "Cinnamon (Wayland session)",
+        "icon": "",
+        "wm_class": "",
+        "exec": "cinnamon"
+    },
+    "mintupdate": {
+        "name": "Update Manager",
+        "icon": "mintupdate",
+        "wm_class": "",
+        "exec": "mintupdate"
+    },
+    "im-config": {
+        "name": "Input Method",
+        "icon": "input-keyboard",
+        "wm_class": "",
+        "exec": "im-config"
+    },
+    "cinnamon-settings-desktop": {
+        "name": "Desktop",
+        "icon": "cs-desktop",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "goa-oauth2-handler": {
+        "name": "GNOME OAuth2 Handler",
+        "icon": "",
+        "wm_class": "",
+        "exec": "goa-oauth2-handler"
+    },
+    "org.gnome.onlineaccounts.oauth2": {
+        "name": "GNOME OAuth2 Handler",
+        "icon": "",
+        "wm_class": "",
+        "exec": "goa-oauth2-handler"
+    },
+    "timeshift-launcher": {
+        "name": "Timeshift",
+        "icon": "timeshift",
+        "wm_class": "",
+        "exec": "timeshift-launcher"
+    },
+    "timeshift-gtk": {
+        "name": "Timeshift",
+        "icon": "timeshift",
+        "wm_class": "",
+        "exec": "timeshift-launcher"
+    },
+    "virtualbox": {
+        "name": "Open Oracle VM Manager",
+        "icon": "virtualbox",
+        "wm_class": "",
+        "exec": "VirtualBox"
+    },
+    "env": {
+        "name": "System Settings",
+        "icon": "preferences-desktop",
+        "wm_class": "",
+        "exec": "env"
+    },
+    "cinnamon-settings-extensions": {
+        "name": "Extensions",
+        "icon": "cs-extensions",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "nemo-autorun-software": {
+        "name": "Autorun Prompt",
+        "icon": "application-x-executable",
+        "wm_class": "",
+        "exec": "nemo-autorun-software"
+    },
+    "chocolate-heretic": {
+        "name": "Chocolate Heretic",
+        "icon": "chocolate-heretic",
+        "wm_class": "",
+        "exec": "chocolate-heretic"
+    },
+    "org.chocolate_doom.heretic": {
+        "name": "Chocolate Heretic",
+        "icon": "chocolate-heretic",
+        "wm_class": "",
+        "exec": "chocolate-heretic"
+    },
+    "gnome-calendar": {
+        "name": "Calendar",
+        "icon": "org.gnome.Calendar",
+        "wm_class": "",
+        "exec": "gnome-calendar"
+    },
+    "org.gnome.calendar": {
+        "name": "Calendar",
+        "icon": "org.gnome.Calendar",
+        "wm_class": "",
+        "exec": "gnome-calendar"
+    },
+    "fingwit": {
+        "name": "Fingerprints",
+        "icon": "fingwit",
+        "wm_class": "",
+        "exec": "fingwit"
+    },
+    "cinnamon-settings-effects": {
+        "name": "Effects",
+        "icon": "cs-desktop-effects",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "xdg-desktop-portal-xapp": {
+        "name": "Portal",
+        "icon": "xsi-cog-symbolic",
+        "wm_class": "",
+        "exec": "xdg-desktop-portal-xapp"
+    },
+    "gcr-viewer": {
+        "name": "View file",
+        "icon": "",
+        "wm_class": "",
+        "exec": "gcr-viewer"
+    },
+    "cinnamon-network-panel": {
+        "name": "Network",
+        "icon": "cs-network",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "nm-connection-editor": {
+        "name": "Advanced Network Configuration",
+        "icon": "preferences-system-network",
+        "wm_class": "",
+        "exec": "nm-connection-editor"
+    },
+    "nm-applet": {
+        "name": "NetworkManager Applet",
+        "icon": "nm-device-wireless",
+        "wm_class": "",
+        "exec": "nm-applet"
+    },
+    "mintinstall": {
+        "name": "Software Manager",
+        "icon": "software-properties-mint",
+        "wm_class": "",
+        "exec": "mintinstall"
+    },
+    "mate-color-select": {
+        "name": "Color selection dialog",
+        "icon": "gtk-select-color",
+        "wm_class": "",
+        "exec": "mate-color-select"
+    },
+    "gnome-disk-image-mounter": {
+        "name": "Disk Image Mounter",
+        "icon": "drive-removable-media",
+        "wm_class": "",
+        "exec": "gnome-disk-image-mounter"
+    },
+    "vlc": {
+        "name": "VLC media player",
+        "icon": "vlc",
+        "wm_class": "",
+        "exec": "vlc"
+    },
+    "metacity": {
+        "name": "Metacity",
+        "icon": "preferences-system-windows",
+        "wm_class": "",
+        "exec": "metacity"
+    },
+    "ibus-ui-gtk3": {
+        "name": "IBus Wayland",
+        "icon": "ibus",
+        "wm_class": "",
+        "exec": "ibus-ui-gtk3"
+    },
+    "org.freedesktop.ibus.panel.wayland.gtk3": {
+        "name": "IBus Wayland",
+        "icon": "ibus",
+        "wm_class": "",
+        "exec": "ibus-ui-gtk3"
+    },
+    "cinnamon-settings-default": {
+        "name": "Preferred Applications",
+        "icon": "cs-default-applications",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "kitty": {
+        "name": "kitty",
+        "icon": "kitty",
+        "wm_class": "",
+        "exec": "kitty"
+    },
+    "mintwelcome": {
+        "name": "Welcome Screen",
+        "icon": "mintwelcome",
+        "wm_class": "",
+        "exec": "mintwelcome"
+    },
+    "libreoffice-calc": {
+        "name": "New Spreadsheet",
+        "icon": "document-new",
+        "wm_class": "libreoffice-calc",
+        "exec": "libreoffice"
+    },
+    "pix": {
+        "name": "New Window",
+        "icon": "pix",
+        "wm_class": "",
+        "exec": "pix"
+    },
+    "pix-import": {
+        "name": "Import with Pix",
+        "icon": "pix",
+        "wm_class": "",
+        "exec": "pix"
+    },
+    "ibus-setup": {
+        "name": "IBus Preferences",
+        "icon": "ibus-setup",
+        "wm_class": "",
+        "exec": "ibus-setup"
+    },
+    "org.freedesktop.ibus.setup": {
+        "name": "IBus Preferences",
+        "icon": "ibus-setup",
+        "wm_class": "",
+        "exec": "ibus-setup"
+    },
+    "gcr-prompter": {
+        "name": "Access Prompt",
+        "icon": "security-medium",
+        "wm_class": "",
+        "exec": "gcr-prompter"
+    },
+    "cinnamon-settings-nightlight": {
+        "name": "Night Light",
+        "icon": "cs-nightlight",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-screensaver": {
+        "name": "Screensaver",
+        "icon": "cs-screensaver",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "python3.12": {
+        "name": "Python (v3.12)",
+        "icon": "/usr/share/pixmaps/python3.12.xpm",
+        "wm_class": "",
+        "exec": "python3.12"
+    },
+    "cinnamon-settings-windows": {
+        "name": "Windows",
+        "icon": "cs-windows",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "yelp": {
+        "name": "Help",
+        "icon": "org.gnome.Yelp",
+        "wm_class": "",
+        "exec": "yelp"
+    },
+    "chocolate-strife": {
+        "name": "Chocolate Strife",
+        "icon": "chocolate-strife",
+        "wm_class": "",
+        "exec": "chocolate-strife"
+    },
+    "org.chocolate_doom.strife": {
+        "name": "Chocolate Strife",
+        "icon": "chocolate-strife",
+        "wm_class": "",
+        "exec": "chocolate-strife"
+    },
+    "cinnamon-settings-power": {
+        "name": "Power Management",
+        "icon": "cs-power",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "gufw": {
+        "name": "Firewall Configuration",
+        "icon": "gufw",
+        "wm_class": "",
+        "exec": "gufw"
+    },
+    "mintinstall-fp-handler": {
+        "name": "Software Manager",
+        "icon": "mintinstall",
+        "wm_class": "",
+        "exec": "mintinstall-fp-handler"
+    },
+    "cinnamon-settings-notifications": {
+        "name": "Notifications",
+        "icon": "cs-notifications",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "gkbd-keyboard-display": {
+        "name": "Keyboard Layout",
+        "icon": "preferences-desktop-keyboard",
+        "wm_class": "",
+        "exec": "gkbd-keyboard-display"
+    },
+    "mintbackup": {
+        "name": "Backup Tool",
+        "icon": "mintbackup",
+        "wm_class": "",
+        "exec": "mintbackup"
+    },
+    "chocolate-hexen": {
+        "name": "Chocolate Hexen",
+        "icon": "chocolate-hexen",
+        "wm_class": "",
+        "exec": "chocolate-hexen"
+    },
+    "org.chocolate_doom.hexen": {
+        "name": "Chocolate Hexen",
+        "icon": "chocolate-hexen",
+        "wm_class": "",
+        "exec": "chocolate-hexen"
+    },
+    "nemo": {
+        "name": "Trash",
+        "icon": "system-file-manager",
+        "wm_class": "",
+        "exec": "nemo"
+    },
+    "gucharmap": {
+        "name": "Character Map",
+        "icon": "accessories-character-map",
+        "wm_class": "",
+        "exec": "gucharmap"
+    },
+    "evolution-oauth2-handler": {
+        "name": "Evolution Data Server OAuth2 Handler",
+        "icon": "",
+        "wm_class": "",
+        "exec": "evolution-oauth2-handler"
+    },
+    "org.gnome.evolution-data-server.oauth2-handler": {
+        "name": "Evolution Data Server OAuth2 Handler",
+        "icon": "",
+        "wm_class": "",
+        "exec": "evolution-oauth2-handler"
+    },
+    "cinnamon-settings-mouse": {
+        "name": "Mouse and Touchpad",
+        "icon": "cs-mouse",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-dbus-command": {
+        "name": "Virtual keyboard",
+        "icon": "cinnamon-virtual-keyboard",
+        "wm_class": "",
+        "exec": "cinnamon-dbus-command"
+    },
+    "cinnamon-onscreen-keyboard": {
+        "name": "Virtual keyboard",
+        "icon": "cinnamon-virtual-keyboard",
+        "wm_class": "",
+        "exec": "cinnamon-dbus-command"
+    },
+    "cinnamon-settings-thunderbolt": {
+        "name": "Thunderbolt",
+        "icon": "cs-thunderbolt",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon2d": {
+        "name": "Cinnamon 2D",
+        "icon": "",
+        "wm_class": "",
+        "exec": "cinnamon2d"
+    },
+    "cinnamon-settings-calendar": {
+        "name": "Date & Time",
+        "icon": "cs-date-time",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-sound": {
+        "name": "Sound",
+        "icon": "cs-sound",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "ocs-url": {
+        "name": "ocs-url",
+        "icon": "ocs-url",
+        "wm_class": "",
+        "exec": "ocs-url"
+    },
+    "cinnamon-settings-applets": {
+        "name": "Applets",
+        "icon": "cs-applets",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-panel": {
+        "name": "Panel",
+        "icon": "cs-panel",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "mintinstall-kde": {
+        "name": "Software Manager",
+        "icon": "software-properties-mint",
+        "wm_class": "",
+        "exec": "mintinstall"
+    },
+    "driver-manager": {
+        "name": "Driver Manager",
+        "icon": "mintdrivers",
+        "wm_class": "",
+        "exec": "driver-manager"
+    },
+    "mintdrivers": {
+        "name": "Driver Manager",
+        "icon": "mintdrivers",
+        "wm_class": "",
+        "exec": "driver-manager"
+    },
+    "cinnamon-settings-fonts": {
+        "name": "Font Selection",
+        "icon": "cs-fonts",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "mintsysadm": {
+        "name": "System Administration",
+        "icon": "mintsysadm",
+        "wm_class": "",
+        "exec": "pkexec"
+    },
+    "hplj10xx_gui.tcl": {
+        "name": "Reactivate HP LaserJet 1018/1020 after reloading paper",
+        "icon": "/usr/share/pixmaps/hplj1020_icon.png",
+        "wm_class": "",
+        "exec": "hplj10xx_gui.tcl"
+    },
+    "hplj1020": {
+        "name": "Reactivate HP LaserJet 1018/1020 after reloading paper",
+        "icon": "/usr/share/pixmaps/hplj1020_icon.png",
+        "wm_class": "",
+        "exec": "hplj10xx_gui.tcl"
+    },
+    "libreoffice-draw": {
+        "name": "New Drawing",
+        "icon": "document-new",
+        "wm_class": "libreoffice-draw",
+        "exec": "libreoffice"
+    },
+    "mintlocale-im": {
+        "name": "Input method",
+        "icon": "mintlocale-im",
+        "wm_class": "",
+        "exec": "mintlocale-im"
+    },
+    "csd-automount": {
+        "name": "Files",
+        "icon": "folder",
+        "wm_class": "",
+        "exec": "csd-automount"
+    },
+    "file-roller": {
+        "name": "Archive Manager",
+        "icon": "org.gnome.FileRoller",
+        "wm_class": "",
+        "exec": "file-roller"
+    },
+    "org.gnome.fileroller": {
+        "name": "Archive Manager",
+        "icon": "org.gnome.FileRoller",
+        "wm_class": "",
+        "exec": "file-roller"
+    },
+    "cinnamon-killer-daemon": {
+        "name": "Cinnamon Killer Daemon",
+        "icon": "reload",
+        "wm_class": "",
+        "exec": "cinnamon-killer-daemon"
+    },
+    "cinnamon-settings-privacy": {
+        "name": "Privacy",
+        "icon": "cs-privacy",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "system-config-printer": {
+        "name": "Printers",
+        "icon": "printer",
+        "wm_class": "",
+        "exec": "system-config-printer"
+    },
+    "drawing": {
+        "name": "Edit Image in Clipboard",
+        "icon": "com.github.maoschanz.drawing",
+        "wm_class": "",
+        "exec": "drawing"
+    },
+    "com.github.maoschanz.drawing": {
+        "name": "Edit Image in Clipboard",
+        "icon": "com.github.maoschanz.drawing",
+        "wm_class": "",
+        "exec": "drawing"
+    },
+    "transmission-gtk": {
+        "name": "Start Transmission Minimized",
+        "icon": "transmission",
+        "wm_class": "",
+        "exec": "transmission-gtk"
+    },
+    "cinnamon-settings-workspaces": {
+        "name": "Workspaces",
+        "icon": "cs-workspaces",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "xdg-desktop-portal-gtk": {
+        "name": "Portal",
+        "icon": "applications-system-symbolic",
+        "wm_class": "",
+        "exec": "xdg-desktop-portal-gtk"
+    },
+    "baobab": {
+        "name": "Disk Usage Analyzer",
+        "icon": "org.gnome.baobab",
+        "wm_class": "",
+        "exec": "baobab"
+    },
+    "org.gnome.baobab": {
+        "name": "Disk Usage Analyzer",
+        "icon": "org.gnome.baobab",
+        "wm_class": "",
+        "exec": "baobab"
+    },
+    "mintupdate-kde": {
+        "name": "Update Manager",
+        "icon": "mintupdate",
+        "wm_class": "",
+        "exec": "mintupdate"
+    },
+    "rhythmbox-client": {
+        "name": "Rhythmbox",
+        "icon": "org.gnome.Rhythmbox3",
+        "wm_class": "",
+        "exec": "rhythmbox-client"
+    },
+    "org.gnome.rhythmbox3": {
+        "name": "Stop & Quit",
+        "icon": "org.gnome.Rhythmbox3",
+        "wm_class": "",
+        "exec": "rhythmbox-client"
+    },
+    "ibus-extension-gtk3": {
+        "name": "Emoji Choice",
+        "icon": "ibus",
+        "wm_class": "",
+        "exec": "ibus-extension-gtk3"
+    },
+    "org.freedesktop.ibus.panel.extension.gtk3": {
+        "name": "Emoji Choice",
+        "icon": "ibus",
+        "wm_class": "",
+        "exec": "ibus-extension-gtk3"
+    },
+    "thingy": {
+        "name": "Library",
+        "icon": "thingy",
+        "wm_class": "",
+        "exec": "thingy"
+    },
+    "cinnamon-settings-users": {
+        "name": "Users and Groups",
+        "icon": "system-users",
+        "wm_class": "",
+        "exec": "cinnamon-settings-users"
+    },
+    "onboard-settings": {
+        "name": "Onboard Settings",
+        "icon": "onboard",
+        "wm_class": "",
+        "exec": "onboard-settings"
+    },
+    "gnome-calculator": {
+        "name": "Calculator",
+        "icon": "org.gnome.Calculator",
+        "wm_class": "",
+        "exec": "gnome-calculator"
+    },
+    "org.gnome.calculator": {
+        "name": "Calculator",
+        "icon": "org.gnome.Calculator",
+        "wm_class": "",
+        "exec": "gnome-calculator"
+    },
+    "cinnamon-settings-themes": {
+        "name": "Themes",
+        "icon": "cs-themes",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-settings-desklets": {
+        "name": "Desklets",
+        "icon": "cs-desklets",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "info": {
+        "name": "TeXInfo",
+        "icon": "dialog-information",
+        "wm_class": "",
+        "exec": "info"
+    },
+    "org.gnome.rhythmbox3.device": {
+        "name": "Rhythmbox",
+        "icon": "org.gnome.Rhythmbox3",
+        "wm_class": "",
+        "exec": "rhythmbox-client"
+    },
+    "thunderbird-esr": {
+        "name": "Contacts",
+        "icon": "thunderbird",
+        "wm_class": "thunderbird-esr",
+        "exec": "thunderbird"
+    },
+    "thunderbird": {
+        "name": "Contacts",
+        "icon": "thunderbird",
+        "wm_class": "thunderbird-esr",
+        "exec": "thunderbird"
+    },
+    "mintreport-tray": {
+        "name": "System Information",
+        "icon": "mintreport",
+        "wm_class": "",
+        "exec": "mintreport-tray"
+    },
+    "mintstick-kde": {
+        "name": "USB Image Writer",
+        "icon": "system-run",
+        "wm_class": "",
+        "exec": "mintstick"
+    },
+    "freedoom2": {
+        "name": "Freedoom 2",
+        "icon": "io.github.freedoom.Phase2",
+        "wm_class": "",
+        "exec": "freedoom2"
+    },
+    "io.github.freedoom.phase2": {
+        "name": "Freedoom 2",
+        "icon": "io.github.freedoom.Phase2",
+        "wm_class": "",
+        "exec": "freedoom2"
+    },
+    "cinnamon-settings-user": {
+        "name": "Account details",
+        "icon": "cs-user",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "cinnamon-wayland": {
+        "name": "Cinnamon (Wayland session)",
+        "icon": "",
+        "wm_class": "",
+        "exec": "cinnamon"
+    },
+    "hypnotix": {
+        "name": "Hypnotix",
+        "icon": "hypnotix",
+        "wm_class": "",
+        "exec": "hypnotix"
+    },
+    "mintstick-format": {
+        "name": "USB Stick Formatter",
+        "icon": "mintstick",
+        "wm_class": "",
+        "exec": "mintstick"
+    },
+    "ibus": {
+        "name": "Emoji Choice",
+        "icon": "ibus",
+        "wm_class": "",
+        "exec": "ibus"
+    },
+    "org.freedesktop.ibus.panel.emojier": {
+        "name": "Emoji Choice",
+        "icon": "ibus",
+        "wm_class": "",
+        "exec": "ibus"
+    },
+    "mate-panel": {
+        "name": "Panel",
+        "icon": "mate-panel",
+        "wm_class": "",
+        "exec": "mate-panel"
+    },
+    "org.gnome.terminal": {
+        "name": "Preferences",
+        "icon": "org.gnome.Terminal",
+        "wm_class": "Gnome-terminal",
+        "exec": "gnome-terminal"
+    },
+    "cinnamon-wacom-panel": {
+        "name": "Graphics Tablet",
+        "icon": "cs-tablet",
+        "wm_class": "",
+        "exec": "cinnamon-settings"
+    },
+    "webapp-onlinechat4519": {
+        "name": "Matrix",
+        "icon": "mintchat",
+        "wm_class": "WebApp-OnlineChat4519",
+        "exec": "mintchat"
+    },
+    "mintchat": {
+        "name": "Matrix",
+        "icon": "mintchat",
+        "wm_class": "WebApp-OnlineChat4519",
+        "exec": "mintchat"
+    },
+    "youtube": {
+        "name": "YouTube",
+        "icon": "Youtube-youtube.com",
+        "wm_class": "",
+        "exec": "firefox"
+    }
+}
