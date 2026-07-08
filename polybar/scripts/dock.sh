@@ -3,6 +3,11 @@
 APP="$1"
 CLASS="$2"
 
+if [ -z "$APP" ] || [ -z "$CLASS" ]; then
+    echo "dock.sh: usage: dock.sh <app_command> <window_class>" >&2
+    exit 1
+fi
+
 # buscar ventana exacta (mejor coincidencia)
 WIN_ID=$(wmctrl -lx | awk -v cls="$CLASS" '
 tolower($3) ~ tolower(cls) {print $1; exit}
