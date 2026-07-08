@@ -1,7 +1,6 @@
 #!/bin/bash
 
-# Rofi configuration for consistent styling
-ROFI_CMD="rofi -dmenu -i -p 🌐 Network"
+source "$(dirname "${BASH_SOURCE[0]}")/lib.sh"
 
 # Menu options (easy to expand)
 OPTIONS="📶 WiFi Settings
@@ -10,7 +9,7 @@ OPTIONS="📶 WiFi Settings
 ⏱️ Speed Test"
 
 # Capture user selection
-CHOICE=$(echo -e "$OPTIONS" | $ROFI_CMD)
+CHOICE=$(echo -e "$OPTIONS" | rofi_menu "🌐 Network")
 
 # Execute action based on selection with state management
 case "$CHOICE" in
