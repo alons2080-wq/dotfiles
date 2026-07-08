@@ -8,7 +8,7 @@ WIN=$(wmctrl -lx | grep -i "$CLASS" | awk '{print $1}' | head -n 1)
 
 if [ -z "$WIN" ]; then
     # No existe → abrir
-    $APP_CMD &
+    "$APP_CMD" &
     exit 0
 fi
 
