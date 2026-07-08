@@ -3,6 +3,11 @@
 APP_CMD=$1
 CLASS=$2
 
+if [ -z "$APP_CMD" ] || [ -z "$CLASS" ]; then
+    echo "toggle.sh: usage: toggle.sh <app_command> <window_class>" >&2
+    exit 1
+fi
+
 # Buscar ventana
 WIN=$(wmctrl -lx | grep -i "$CLASS" | awk '{print $1}' | head -n 1)
 

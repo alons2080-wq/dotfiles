@@ -9,6 +9,11 @@ import glob
 CACHE_FILE = os.path.expanduser("~/.config/polybar/scripts/cache.json")
 ICONS_FILE = os.path.expanduser("~/.config/polybar/scripts/icons.json")
 
+
+def log(message):
+    """Report a non-fatal error to stderr instead of silently swallowing it."""
+    print(f"running_apps: {message}", file=sys.stderr, flush=True)
+
 PINNED_APPS = {
     "kitty", "kitty.kitty", 
     "firefox", "navigator.firefox", 
@@ -23,8 +28,8 @@ def load_json(path):
         try:
             with open(path, "r", encoding="utf-8") as f:
                 return json.load(f)
-        except:
-            pass
+        except (OSError, json.JSONDecodeError) as e:
+            log(f"failed to read {path}: {e}")
     return {}
 
 def save_json(path, data):
@@ -32,8 +37,8 @@ def save_json(path, data):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=4)
-    except:
-        pass
+    except OSError as e:
+        log(f"failed to write {path}: {e}")
 
 def parse_desktop_files():
     apps = {}
@@ -68,8 +73,8 @@ def parse_desktop_files():
                 
                 filename = os.path.basename(filepath).replace(".desktop", "").lower()
                 apps[filename] = app_data
-            except:
-                pass
+            except (OSError, IndexError) as e:
+                log(f"failed to parse desktop file {filepath}: {e}")
     return apps
 
 def get_apps_cache():
@@ -95,7 +100,8 @@ def resolve_app(wm_class, cache):
 def get_running_windows():
     try:
         output = subprocess.check_output(["wmctrl", "-lx"], stderr=subprocess.DEVNULL).decode("utf-8", errors="ignore")
-    except:
+    except (subprocess.CalledProcessError, FileNotFoundError, OSError) as e:
+        log(f"wmctrl failed: {e}")
         return []
     
     windows = []

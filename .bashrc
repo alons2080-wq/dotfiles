@@ -124,7 +124,11 @@ fastfetch() {
 
     banner=$(find "$assets" -maxdepth 1 -name "banner*.txt" ! -name "banner.txt" | shuf -n1)
 
-    cp "$banner" "$assets/banner.txt"
+    if [ -n "$banner" ]; then
+        cp "$banner" "$assets/banner.txt" || echo "fastfetch: failed to copy banner '$banner'" >&2
+    else
+        echo "fastfetch: no banner found in '$assets'" >&2
+    fi
 
     command fastfetch
 }
