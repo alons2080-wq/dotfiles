@@ -10,7 +10,7 @@ tolower($3) ~ tolower(cls) {print $1; exit}
 
 # si no existe → abrir
 if [ -z "$WIN_ID" ]; then
-    $APP &
+    "$APP" &
     exit 0
 fi
 
